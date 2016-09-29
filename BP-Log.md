@@ -1,4 +1,12 @@
-**September 19th**
+**September 25 to October 1**
+
+Updating documentation for each view controller class, so that it is easy to tell which code belongs to which screen in the storyboard. 
+
+Adding SwiftyJSON to OurTableViewController.swift, the View Controller for Browse Collections. This will allow the Collections cells to be populated with data from the HHA API, and from there I will load background images for each cell based on the first item in each collection.
+
+It would be nice to rename the classes so they fit with the name of the page (for example rename this class to BrowseCollectionViewController) but I'm not confident I can do that atm without messing up another part of the code, so I'll wait on that. 
+
+**September 18 to September 24**
 
 Added pod for SDWebImage. https://github.com/rs/SDWebImage
 
