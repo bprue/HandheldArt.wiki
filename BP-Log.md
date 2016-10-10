@@ -1,7 +1,9 @@
 **October 9 to October 15**
+Complete: 
+* Updated "Browse Collections" cells so that only the names of collections are shown (remove texts like "Sarah Funk and Molly Carlson" or dates, etc) 
+* Figure out how to scale images based on a given width. (Example: if original image is 500 wide by 100 tall, and we need it to be 100 wide, it should automatically determine the proportional height to be 20 tall. Keep ratio) - Complete mostly... There is no easy way to do this so it is much simpler to just set the height of the image. The image is still scaled accordingly and stays within constraints. 
+
 TODO:
-* Update "Browse Collections" cells so that only the names of collections are shown (remove texts like "Sarah Funk and Molly Carlson" or dates, etc)  _COMPLETE!_
-* Figure out how to scale images based on a given width. (Example: if original image is 500 wide by 100 tall, and we need it to be 100 wide, it should automatically determine the proportional height to be 20 tall. Keep ratio) 
 * Link Browse Collection/Enduring Ideas cells to actual pages... so actually have it go to the appropriate page once you click on a cell 
 
 **September 25 to October 1**
