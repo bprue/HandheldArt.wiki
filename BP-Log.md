@@ -1,3 +1,10 @@
+**October 9 to October 15**
+
+TODO:
+* Update "Browse Collections" cells so that only the names of collections are shown (remove texts like "Sarah Funk and Molly Carlson" or dates, etc)
+* Figure out how to scale images based on a given width. (Example: if original image is 500 wide by 100 tall, and we need it to be 100 wide, it should automatically determine the proportional height to be 20 tall. Keep ratio) 
+* Link Browse Collection/Enduring Ideas cells to actual pages... so actually have it go to the appropriate page once you click on a cell 
+
 **September 25 to October 1**
 
 Updating documentation for each view controller class, so that it is easy to tell which code belongs to which screen in the storyboard. 
