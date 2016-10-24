@@ -1,3 +1,7 @@
+**October 23 to October 29**
+
+* Updated Xcode, which now uses Swift 3. Currently working on converting everything to Swift 3... 
+
 **October 9 to October 15**
 
 Complete: 
