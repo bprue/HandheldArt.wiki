@@ -1,6 +1,10 @@
-**October 23 to October 29**
+**October 23 to October 29**  
+* Updated Xcode, which now uses Swift 3. Converted everything to Swift 3, fixed errors, now compiles and builds successfully again.
+* To do: Enduring idea descriptions match text of description in JSON exactly -- need to parse out html commands and only get text....  
 
-* Updated Xcode, which now uses Swift 3. Currently working on converting everything to Swift 3... 
+**October 16 to October 22** 
+
+* Enduring ideas names and descriptions (for a single Enduring Idea page) now load from Omeka. 
 
 **October 9 to October 15**
 
