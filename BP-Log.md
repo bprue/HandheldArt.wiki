@@ -1,3 +1,11 @@
+**October 30 to November 5**  
+* Enduring idea description text is now just text - all HTML tags parsed out. (Will need to figure out how to separate description, unit plans, etc. but for now it is readable and looks okay.)   
+* Enduring idea gallery now loads images from Omeka!! There is a working gallery! WOO! Currently it is a single gallery page with 2 columns and vertical scrolling. It is also fairly slow to load.   
+  -To do (shortest term): For now, I'm just  going to add in an activity indicator so the user knows something is happening and the app didn't break.   
+  -To do (short term): Look into separating gallery into 2x3 pages, perhaps this will make it faster because it's loading less images at once.   
+  -To do (long term): Currently images are not being stored across enduring ideas, so if a user views the Aging gallery, then Beauty gallery, then goes back to Aging, the Aging images load all over again. I think Core Data would store the images for an entire app use... but this would require tons of restructuring (I think) and what we want right now is a working app. Maybe this is a Spring semester task.
+
+
 **October 23 to October 29**  
 * Updated Xcode, which now uses Swift 3. Converted everything to Swift 3, fixed errors, now compiles and builds successfully again.
 * To do: Enduring idea descriptions match text of description in JSON exactly -- need to parse out html commands and only get text....  
