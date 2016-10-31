@@ -8,7 +8,8 @@
 
 **October 23 to October 29**  
 * Updated Xcode, which now uses Swift 3. Converted everything to Swift 3, fixed errors, now compiles and builds successfully again.
-* To do: Enduring idea descriptions match text of description in JSON exactly -- need to parse out html commands and only get text....  
+* To do: Enduring idea descriptions match text of description in JSON exactly -- need to parse out html commands and only get text....   
+* Attended staff meeting. HHA team updated everyone on status of apps. Passed around 2 devices with the current app. 
 
 **October 16 to October 22** 
 
