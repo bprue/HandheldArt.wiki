@@ -1,3 +1,6 @@
+**November 6 to November 12**   
+* Omeka/HHA website is currently down so I am unable to work on anything related to the galleries at the moment. So in the mean time I am exploring the settings page, particularly creating a slider that increases/decreases font size for all view controllers. 
+
 **October 30 to November 5**  
 * Enduring idea description text is now just text - all HTML tags parsed out. (Will need to figure out how to separate description, unit plans, etc. but for now it is readable and looks okay.)   
 * Enduring idea gallery now loads images from Omeka!! There is a working gallery! WOO! Currently it is a single gallery page with 2 columns and vertical scrolling. It is also fairly slow to load.   
