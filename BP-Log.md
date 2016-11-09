@@ -1,5 +1,7 @@
 **November 6 to November 12**   
 * Omeka/HHA website is currently down so I am unable to work on anything related to the galleries at the moment. So in the mean time I am exploring the settings page, particularly creating a slider that increases/decreases font size for all view controllers. 
+* Nov 9th update: Omeka back up and running. 
+* For Browse Collections & Browse Enduring Ideas: Galleries now load, and you can click on a cell in the gallery to view a larger version of that item. Currently, the Collection gallery only loads the first 6 items in that gallery (this was intentional so it would be faster. Will change later). To do: add metadata about each item so that also pops up when you click on a single item. 
 
 **October 30 to November 5**  
 * Enduring idea description text is now just text - all HTML tags parsed out. (Will need to figure out how to separate description, unit plans, etc. but for now it is readable and looks okay.)   
