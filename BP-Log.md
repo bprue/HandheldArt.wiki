@@ -1,19 +1,19 @@
 **November 6 to November 12**   
-* Omeka/HHA website is currently down so I am unable to work on anything related to the galleries at the moment. So in the mean time I am exploring the settings page, particularly creating a slider that increases/decreases font size for all view controllers. 
-* Nov 9th update: Omeka back up and running. 
-* For Browse Collections & Browse Enduring Ideas: Galleries now load, and you can click on a cell in the gallery to view a larger version of that item. Currently, the Collection gallery only loads the first 6 items in that gallery (this was intentional so it would be faster. Will change later). To do: add metadata about each item so that also pops up when you click on a single item. 
+* Omeka/HHA website is currently down so I am unable to work on anything related to the galleries at the moment. So in the mean time I am exploring the settings page, particularly creating a slider that increases/decreases font size for all view controllers.  
+* Nov 9th update: Omeka back up and running.  
+* For Browse Collections & Browse Enduring Ideas: Galleries now load, and you can click on a cell in the gallery to view a larger version of that item. Currently, the Collection gallery only loads the first 6 items in that gallery (this was intentional so it would be faster. Will change later). **To do:** add metadata about each item so that also pops up when you click on a single item.   
+* Completed: added UIActivityIndicator (basically a loading symbol) for both gallery pages. Now, while gallery loads, users will know the app is working instead of just frozen. 
 
 **October 30 to November 5**  
 * Enduring idea description text is now just text - all HTML tags parsed out. (Will need to figure out how to separate description, unit plans, etc. but for now it is readable and looks okay.)   
 * Enduring idea gallery now loads images from Omeka!! There is a working gallery! WOO! Currently it is a single gallery page with 2 columns and vertical scrolling. It is also fairly slow to load.   
-  -To do (shortest term): For now, I'm just  going to add in an activity indicator so the user knows something is happening and the app didn't break.   
   -To do (short term): Look into separating gallery into 2x3 pages, perhaps this will make it faster because it's loading less images at once.   
   -To do (long term): Currently images are not being stored across enduring ideas, so if a user views the Aging gallery, then Beauty gallery, then goes back to Aging, the Aging images load all over again. I think Core Data would store the images for an entire app use... but this would require tons of restructuring (I think) and what we want right now is a working app. Maybe this is a Spring semester task.
 
 
 **October 23 to October 29**  
 * Updated Xcode, which now uses Swift 3. Converted everything to Swift 3, fixed errors, now compiles and builds successfully again.
-* To do: Enduring idea descriptions match text of description in JSON exactly -- need to parse out html commands and only get text....   
+* **To do:** Enduring idea descriptions match text of description in JSON exactly -- need to parse out html commands and only get text....   
 * Attended staff meeting. HHA team updated everyone on status of apps. Passed around 2 devices with the current app. 
 
 **October 16 to October 22** 
