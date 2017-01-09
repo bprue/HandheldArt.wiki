@@ -2,7 +2,7 @@
 * Metadata now appears for the single items in Enduring Idea galleries.   
 * Each Collection page now has the description of that gallery's descriptions (from HHA website).   
 * TODO (as discussed in last meeting):    
-1. Zoomable view for each single item  
+1. Zoomable view for each single item  **//zooming functionality works for Enduring Idea single items!!**
 2. Ability to download an image to device  
 3. Add citations to metadata **//looked into this - citations seem to be automatically generated based on access time - realized students might want different citation style guides (APA? MLA?) so possibly better not to have citation at all**
 4. Parse HTML in Enduring Idea text (open/download unit plans as PDFs?)  
