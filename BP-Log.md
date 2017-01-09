@@ -4,7 +4,7 @@
 * TODO (as discussed in last meeting):    
 1. Zoomable view for each single item  
 2. Ability to download an image to device  
-3. Add citations to metadata  
+3. Add citations to metadata **//looked into this - citations seem to be automatically generated based on access time - realized students might want different citation style guides (APA? MLA?) so possibly better not to have citation at all**
 4. Parse HTML in Enduring Idea text (open/download unit plans as PDFs?)  
 5. Fix activity indicator constraints for Browse Collections page **//COMPLETE**
 
