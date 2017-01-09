@@ -1,3 +1,13 @@
+**January 8 to January 14**   
+* Metadata now appears for the single items in Enduring Idea galleries.   
+* Each Collection page now has the description of that gallery's descriptions (from HHA website).   
+* TODO (as discussed in last meeting):    
+1. Zoomable view for each single item  
+2. Ability to download an image to device  
+3. Add citations to metadata  
+4. Parse HTML in Enduring Idea text (open/download unit plans as PDFs?)  
+5. Fix activity indicator constraints for Browse Collections page  
+
 **November 6 to November 12**   
 * Omeka/HHA website is currently down so I am unable to work on anything related to the galleries at the moment. So in the mean time I am exploring the settings page, particularly creating a slider that increases/decreases font size for all view controllers.  
 * Nov 9th update: Omeka back up and running.  
