@@ -6,7 +6,7 @@
 2. Ability to download an image to device  
 3. Add citations to metadata  
 4. Parse HTML in Enduring Idea text (open/download unit plans as PDFs?)  
-5. Fix activity indicator constraints for Browse Collections page **COMPLETE**
+5. Fix activity indicator constraints for Browse Collections page **//COMPLETE**
 
 **November 6 to November 12**   
 * Omeka/HHA website is currently down so I am unable to work on anything related to the galleries at the moment. So in the mean time I am exploring the settings page, particularly creating a slider that increases/decreases font size for all view controllers.  
