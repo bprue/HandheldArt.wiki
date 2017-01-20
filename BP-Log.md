@@ -1,3 +1,7 @@
+**January 15 to January 21**   
+* Zoomable view & metadata now works for single items in both Enduring Ideas and Collection galleries  
+* Working on image downloading - haven't pushed to repo yet because it's still somewhat broken  
+
 **January 8 to January 14**   
 * Metadata now appears for the single items in Enduring Idea galleries.   
 * Each Collection page now has the description of that gallery's descriptions (from HHA website).   
