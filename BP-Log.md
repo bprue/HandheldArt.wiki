@@ -1,3 +1,11 @@
+**January 29 to February 4**  
+* TO DO:  
+* Parse HTML in Enduring Idea text (open/download unit plans as PDFs)  
+* Further image downloading research...so far no luck. I might be searching it wrong because most of what I've found involves downloading the image from the web into the app - rather than downloading the image from the app onto the device. Alternatives? 
+
+**January 22 to January 28**   
+* Worked on documentation and cleaning up code 
+
 **January 15 to January 21**   
 * Zoomable view & metadata now works for single items in both Enduring Ideas and Collection galleries  
 * Working on image downloading - haven't pushed to repo yet because it's still somewhat broken  
