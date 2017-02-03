@@ -2,9 +2,9 @@ Below is an example of one Enduring Idea description, text, including HTML tags.
 * I need to edit out certain parts of this (example - want to keep some new line commands (\n) but remove others so there isn't unnecessary blank space.   
 * I need to detect where there is a link so that I can retrieve the unit plan PDF (or whatever it is)   
 
-> <div>
+    <div>
 
-\n
+    \n
 	<p class=\"descriptionText\">\u00a0<\/p>
 \n
 	<p class=\"descriptionText\">\u00a0<\/p>
