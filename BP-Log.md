@@ -1,6 +1,7 @@
 **January 29 to February 4**  
 * TO DO:  
 * Parse HTML in Enduring Idea text (open/download unit plans as PDFs)  
+* Randomize home page item
 * Further image downloading research...so far no luck. I might be searching it wrong because most of what I've found involves downloading the image from the web into the app - rather than downloading the image from the app onto the device. Alternatives? 
 
 **January 22 to January 28**   
