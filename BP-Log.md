@@ -1,6 +1,13 @@
 **January 29 to February 4**  
 * TO DO:  
-* Parse HTML in Enduring Idea text (open/download unit plans as PDFs)  
+* Parse HTML in Enduring Idea text (open/download unit plans as PDFs)   
+  To do this, need to detect the following:   
+  ![](http://i65.tinypic.com/lkyrq.png)  
+  Grab that url, specifically the item number at the end XXX 
+  Then go to: http://handheldart.cas.sc.edu/api/files?item=XXX.   
+  This will take the app to the files page for that Enduring Idea unit plan, which has a direct link to the pdf. This pdf link is what we need, so we'll search through the json to get it!   
+  From there follow this: http://stackoverflow.com/questions/26883816/open-pdf-file-using-swift
+
 * Randomize home page item
 * Further image downloading research...so far no luck. I might be searching it wrong because most of what I've found involves downloading the image from the web into the app - rather than downloading the image from the app onto the device. Alternatives? 
 
