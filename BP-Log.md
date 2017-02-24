@@ -1,3 +1,17 @@
+**Feb 5 to Feb 24**   
+Haven't updated this log very recently, but the app is now ready for its first full demo!  Since last updated, I have completed the following:  
+* Added a random item viewer to the home page, with full metadata   
+* Fixed up the zooming capability and replaced close-button with back-button (close button kept getting in the way when trying to zoom)  
+* Added download to device button (at first, had images save when image was long-pressed. Either is now possible depending on what reviewers think is better)   
+* Added a pop up notification to let user know the image has been stored to their photo album 
+* Fixed HTML parser so the huge blank spaces at the beginning are gone  
+* Detect unit plan pdf links, added webview to view unit plans!!!   
+* Made gallery viewers way faster! (Basically, previously, the app was loading and storing all of the image urls, THEN setting them to the cells' UIImageViews. Now, it grabs and loads urls as the cells load, so the user can view some items while others are still loading)   
+* Removed drop down cells from the About page and replaced with simple description of the app  
+* Removed some unnecessary view controllers, joined the single item page view controller for random item/collection items/enduring idea items.  
+
+I think that's everything!  
+
 **January 29 to February 4**  
 * TO DO:  
 * Parse HTML in Enduring Idea text (open/download unit plans as PDFs)   
