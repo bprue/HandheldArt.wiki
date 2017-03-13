@@ -1,3 +1,17 @@
+**March 12 to March 18**   
+* Removed "enlarge item/download item" buttons. Now, you simply click the image you want to enlarge/zoom, and long-press that image to save it 
+
+**March 5 to March 11**    
+Spring break! 
+
+**Feb 26 to March 4**   
+Met with team to demo the app. To do list after discussion:    
+* Improve navigation through the app   
+* Reduce number of buttons (ex. use long-pressed detection for image downloading instead of a separate button)   
+* Separate/add details to text sections so they're easier to read   
+* Work on overall design of the app    
+* Clean up documentation for future users   
+
 **Feb 5 to Feb 24**   
 Haven't updated this log very recently, but the app is now ready for its first full demo!  Since last updated, I have completed the following:  
 * Added a random item viewer to the home page, with full metadata   
