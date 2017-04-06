@@ -1,3 +1,10 @@
+**March 26 to April 1**   
+* Worked on improving navigation throughout the app. Instead of having a menu button in the top left of every page (that would open the lefthand-side navigation panel) I added in a back button to return to the previous page.   
+* Trying to figure out how to change text size depending on what device is being used (don't want giant text on a tiny screen or vice-versa)  
+
+**March 19 to March 25**  
+* Went through and removed most of the warnings in the app. They mostly related to mismatching constraints/frames (basically, I had manually added constraints on images, buttons etc. that didn't match the automatic placement - a harmless problem but caused a lot of warning messages). There were also a few random variables I had created and never used/removed later, so I got rid of those. 
+
 **March 12 to March 18**   
 * Removed "enlarge item/download item" buttons. Now, you simply click the image you want to enlarge/zoom, and long-press that image to save it 
 
