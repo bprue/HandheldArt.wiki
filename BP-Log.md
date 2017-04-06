@@ -1,3 +1,7 @@
+**April 2 to April 8**   
+* Adding image to Single Collection Description page (right now it's just a short text description about the museum. It would be neat to maybe have a photo of the actual museum/gallery in this spot. Not sure how to add that to Omeka...need password!)   
+* Getting rid of all my random useless test comments throughout the code, cleaning everything up and adding more documentation for future users   
+
 **March 26 to April 1**   
 * Worked on improving navigation throughout the app. Instead of having a menu button in the top left of every page (that would open the lefthand-side navigation panel) I added in a back button to return to the previous page.   
 * Trying to figure out how to change text size depending on what device is being used (don't want giant text on a tiny screen or vice-versa)  
