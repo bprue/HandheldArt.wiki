@@ -1,3 +1,16 @@
+**April 23 to April 29**    
+* Fixing up all remaining bugs and small warnings.    
+* Added in checks to make sure JSON queries don't return nil (basically check to make sure info is there before trying to do something) to Enduring Ideas page   
+* Fixed constraints on About HHA page   
+* Last meeting scheduled for April 28th at 1 PM.    
+
+**April 16 to April 22**    
+* Added in error-checking, to make sure the application doesn’t crash when certain information isn’t available. For example: check if a search query is !nil, then perform task. Otherwise, have a default setting for blank sections.    
+
+**April 9 to April 15**    
+* Reformatted enduring idea page by splitting up the description HTML text (check for key phrases – split text into substrings – enter each string into its respective section). This made the page look a bit nicer and easier to follow overall.    
+* Removed redundant section for Unit Plans (pdfs available at the bottom of page, no need to have their titles earlier in the text)   
+     
 **April 2 to April 8**   
 * Adding image to Single Collection Description page (right now it's just a short text description about the museum. It would be neat to maybe have a photo of the actual museum/gallery in this spot. Not sure how to add that to Omeka...need password!)   
 * Getting rid of all my random useless test comments throughout the code, cleaning everything up and adding more documentation for future users   
