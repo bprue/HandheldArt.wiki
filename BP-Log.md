@@ -2,6 +2,7 @@
 * Fixing up all remaining bugs and small warnings.    
 * Added in checks to make sure JSON queries don't return nil (basically check to make sure info is there before trying to do something) to Enduring Ideas page   
 * Fixed constraints on About HHA page   
+* Changed image long-press from "Image saved to device" to an alert asking the user if the want to save and giving options "save" or "cancel"
 * Last meeting scheduled for April 28th at 1 PM.    
 
 **April 16 to April 22**    
